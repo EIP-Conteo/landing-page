@@ -122,6 +122,21 @@ export default function TermsOfServicePage() {
             abonnement Premium optionnel. {SITE_NAME} est conçu pour un usage
             familial, non commercial et non éducatif au sens scolaire strict.
           </p>
+          <p>
+            Le parent peut créer un <strong>profil par enfant</strong>, régler
+            un <strong>contrôle parental</strong> (contenu, temps d&apos;écran,
+            fonctionnalités), consulter un <strong>tableau de bord</strong> et
+            activer un <strong>mode de lecture adapté à la dyslexie</strong>.
+            Avec Premium, chaque histoire peut se terminer par une{" "}
+            <strong>quête dans la vraie vie</strong> (photo, dessin, balade,
+            petit défi ou partage).
+          </p>
+          <p>
+            Les quêtes sont des activités simples choisies dans une liste relue
+            par l&apos;équipe. Elles se font <strong>sous la responsabilité et
+            la surveillance d&apos;un adulte</strong>, en particulier les quêtes
+            dehors et en cuisine, que le parent peut désactiver.
+          </p>
         </LegalSection>
 
         <LegalSection

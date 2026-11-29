@@ -222,6 +222,42 @@ export default function PrivacyPage() {
                 "Exécution du contrat",
                 "Durée de vie du compte",
               ],
+              [
+                "Profils enfants (prénom, mois et année de naissance, avatar)",
+                "Espace propre à chaque enfant, histoires adaptées à son âge",
+                "Exécution du contrat",
+                "Jusqu'à la suppression du profil par le parent",
+              ],
+              [
+                "Contrôle parental et code parent (haché)",
+                "Restrictions choisies par le parent, protection de l'espace parent",
+                "Exécution du contrat",
+                "Durée de vie du compte",
+              ],
+              [
+                "Durées d'utilisation (sessions de lecture)",
+                "Limite de temps d'écran, tableau de bord du parent, série de jours",
+                "Exécution du contrat",
+                "13 mois, puis suppression automatique",
+              ],
+              [
+                "Quêtes et chapitres bonus (Premium)",
+                "Quêtes dans la vraie vie, carnet d'aventure de l'enfant",
+                "Exécution du contrat",
+                "Durée de vie du compte",
+              ],
+              [
+                "Photos et dessins des quêtes",
+                "Affichage dans le carnet et le chapitre bonus",
+                "Aucun envoi : traitement sur l'appareil",
+                "Restent sur l'appareil, jamais envoyés à nos serveurs",
+              ],
+              [
+                "Réglages de lecture et d'accessibilité (mode dyslexie)",
+                "Confort de lecture de chaque enfant",
+                "Exécution du contrat",
+                "Jusqu'à la suppression du profil",
+              ],
             ]}
           />
         </LegalSection>
@@ -244,8 +280,19 @@ export default function PrivacyPage() {
               géolocalisée, ni localisation approximative.
             </li>
             <li>
-              <strong>Aucun accès à la caméra ni au microphone</strong> de
-              l&apos;appareil.
+              <strong>Aucun accès au microphone</strong> de l&apos;appareil.
+            </li>
+            <li>
+              <strong>La caméra sert uniquement aux quêtes photo</strong>, à la
+              demande de l&apos;enfant ou du parent et avec l&apos;autorisation
+              du système : les photos restent sur l&apos;appareil et ne sont
+              jamais envoyées à nos serveurs ni à l&apos;IA. Le parent peut
+              désactiver ces quêtes dans le contrôle parental.
+            </li>
+            <li>
+              <strong>Le capteur de pas</strong>, s&apos;il est autorisé, ne sert
+              qu&apos;à estimer la distance d&apos;une balade pendant une quête ;
+              seule la distance totale est enregistrée.
             </li>
             <li>
               <strong>Aucun accès aux contacts</strong>, au carnet
@@ -289,6 +336,19 @@ export default function PrivacyPage() {
               statistiques de lecture ;
             </li>
             <li>attribuer et afficher les badges et achievements ;</li>
+            <li>
+              gérer les profils enfants, le contrôle parental et le tableau de
+              bord du parent ;
+            </li>
+            <li>
+              mesurer le temps d&apos;utilisation, pour appliquer la limite
+              d&apos;écran choisie par le parent et lui montrer l&apos;activité
+              de son enfant ;
+            </li>
+            <li>
+              proposer les quêtes dans la vraie vie et les chapitres bonus
+              (Premium) ;
+            </li>
             <li>
               gérer l&apos;abonnement Premium et l&apos;accès aux
               fonctionnalités payantes ;
@@ -356,7 +416,7 @@ export default function PrivacyPage() {
               [
                 "Supabase",
                 "Authentification, base de données, stockage des fichiers (audio, images)",
-                "Email, mot de passe haché, profil, histoires, audio, statistiques",
+                "Email, mot de passe haché, profils (parent et enfants), histoires, audio, statistiques, sessions d'utilisation, quêtes",
                 "UE",
               ],
               [
@@ -456,6 +516,15 @@ export default function PrivacyPage() {
               l&apos;abonnement et à la facturation peuvent être conservées
               jusqu&apos;à 10 ans pour respecter les obligations comptables et
               fiscales applicables.
+            </li>
+            <li>
+              <strong>Sessions d&apos;utilisation</strong> : conservées 13 mois,
+              puis supprimées automatiquement.
+            </li>
+            <li>
+              <strong>Photos et dessins des quêtes</strong> : uniquement sur
+              l&apos;appareil ; effacés à la suppression du profil, du compte ou
+              de l&apos;application.
             </li>
             <li>
               <strong>Cache local</strong> : les histoires téléchargées hors
@@ -580,6 +649,12 @@ export default function PrivacyPage() {
               titulaire des droits RGPD sur les données associées.
             </li>
             <li>
+              Les <strong>profils enfants</strong> sont créés et gérés par le
+              parent depuis son compte, sans adresse email ni mot de passe :
+              seuls un prénom, un mois de naissance et un avatar sont demandés.
+              L&apos;espace parent est protégé par un code.
+            </li>
+            <li>
               Aucune <strong>publicité</strong>, aucun <strong>tracking</strong>{" "}
               et aucun <strong>profilage marketing</strong> ne sont mis en
               œuvre, quel que soit l&apos;âge.
@@ -612,6 +687,14 @@ export default function PrivacyPage() {
             ainsi que les titres et textes d&apos;histoires modifiés, sont aussi
             soumis à <strong>Google Gemini</strong> avant leur enregistrement,
             pour vérifier qu&apos;ils conviennent à des enfants.
+          </p>
+          <p>
+            Les <strong>quêtes</strong> et les <strong>chapitres bonus</strong>{" "}
+            (Premium) sont écrits par Google Gemini à partir du texte de
+            l&apos;histoire et d&apos;une liste d&apos;activités relue par
+            l&apos;équipe. Le prénom de l&apos;enfant n&apos;est jamais transmis
+            à l&apos;IA : il est ajouté par nos serveurs après la génération. Les
+            photos et dessins des quêtes ne quittent jamais l&apos;appareil.
           </p>
           <p>
             Ces traitements ne constituent pas une{" "}
