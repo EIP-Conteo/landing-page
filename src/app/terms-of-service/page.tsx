@@ -9,7 +9,7 @@ import type { TocItem } from "@/components/legal/legal-types";
 
 const SUPPORT_EMAIL = "theo.fabianomattei@gmail.com";
 const SITE_NAME = "Contéo";
-const UPDATED_AT = "20 mai 2026";
+const UPDATED_AT = "29 novembre 2026";
 const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.conteo.xyz").replace(/\/+$/, "");
 
 export const metadata: Metadata = {
@@ -245,9 +245,10 @@ export default function TermsOfServicePage() {
           <p>
             {SITE_NAME} repose sur des modèles d&apos;intelligence artificielle
             générative pour produire le texte et l&apos;audio des histoires. La
-            génération de texte utilise un modèle de langage exécuté via{" "}
-            <strong>Ollama</strong>, tandis que la narration vocale
-            s&apos;appuie sur l&apos;API <strong>Google Gemini TTS</strong>. Le
+            génération du texte et des scènes du roman visuel utilise les
+            modèles <strong>Google Gemini</strong>, tandis que la narration
+            vocale s&apos;appuie sur l&apos;API{" "}
+            <strong>Google Gemini TTS</strong>. Le
             rendu visual novel et les illustrations sont assemblés à partir des
             éléments sélectionnés par l&apos;enfant.
           </p>

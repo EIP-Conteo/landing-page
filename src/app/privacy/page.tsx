@@ -10,7 +10,7 @@ import type { TocItem } from "@/components/legal/legal-types";
 
 const SUPPORT_EMAIL = "theo.fabianomattei@gmail.com";
 const SITE_NAME = "Contéo";
-const UPDATED_AT = "8 octobre 2026";
+const UPDATED_AT = "29 novembre 2026";
 const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.conteo.xyz").replace(/\/+$/, "");
 
 export const metadata: Metadata = {
@@ -372,16 +372,10 @@ export default function PrivacyPage() {
                 "USA",
               ],
               [
-                "Google Gemini TTS",
-                "Génération audio par synthèse vocale (TTS)",
-                "Texte de l'histoire à vocaliser",
+                "Google Gemini",
+                "Génération du texte des histoires et des scènes du roman visuel, narration vocale (Gemini TTS), vérification des créations avant leur enregistrement",
+                "Prompts IA (personnages, objets et décors choisis, réglages de l'histoire), texte de l'histoire, noms, descriptions et dessins créés, titres et textes modifiés",
                 "USA",
-              ],
-              [
-                "Ollama",
-                "Génération du texte des histoires par modèle de langage",
-                "Prompts IA et paramètres de génération",
-                "Hébergement contrôlé par l'éditeur",
               ],
               [
                 "Expo",
@@ -605,12 +599,19 @@ export default function PrivacyPage() {
 
         <LegalSection id="ia" index={13} title="IA et traitement automatisé">
           <p>
-            Les histoires générées par {SITE_NAME} reposent sur des modèles
-            d&apos;intelligence artificielle : <strong>Ollama</strong> pour la
-            génération du texte et <strong>Google Gemini TTS</strong> pour la
-            narration vocale. Les prompts soumis (incluant les choix de
-            personnages, d&apos;objets et de décors) sont transmis à ces modèles
-            dans le seul but de produire l&apos;histoire demandée.
+            Les histoires générées par {SITE_NAME} reposent sur les modèles
+            d&apos;intelligence artificielle <strong>Google Gemini</strong> :
+            génération du texte et des scènes du roman visuel, et{" "}
+            <strong>Google Gemini TTS</strong> pour la narration vocale. Les
+            prompts soumis (incluant les choix de personnages, d&apos;objets et
+            de décors) sont transmis à ces modèles dans le seul but de produire
+            l&apos;histoire demandée.
+          </p>
+          <p>
+            Les personnages, objets et dessins créés dans l&apos;application,
+            ainsi que les titres et textes d&apos;histoires modifiés, sont aussi
+            soumis à <strong>Google Gemini</strong> avant leur enregistrement,
+            pour vérifier qu&apos;ils conviennent à des enfants.
           </p>
           <p>
             Ces traitements ne constituent pas une{" "}
