@@ -74,14 +74,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
-    title: "Contéo : ce soir, c'est votre enfant qui invente l'histoire",
+    title: "Ce soir, votre enfant choisit ses héros, Contéo raconte l'histoire",
     description:
       "Ses héros, un objet magique, un décor : Contéo en fait une histoire unique, racontée d'une voix douce. Gratuit, sans publicité, de 0 à 8 ans.",
     url: SITE_URL,
     locale: "fr_FR",
     images: [
       {
-        url: "/og-image.png?v=2",
+        url: "/og-image.png?v=3",
         width: 1200,
         height: 630,
         alt: "Contéo - Application d'histoires personnalisées pour enfants",
@@ -91,10 +91,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contéo : ce soir, c'est votre enfant qui invente l'histoire",
+    title: "Ce soir, votre enfant choisit ses héros, Contéo raconte l'histoire",
     description:
       "Ses héros, un objet magique, un décor : Contéo en fait une histoire unique, racontée d'une voix douce. Gratuit et sans publicité.",
-    images: ["/og-image.png?v=2"],
+    images: ["/og-image.png?v=3"],
     creator: "@conteo_app",
   },
   robots: {

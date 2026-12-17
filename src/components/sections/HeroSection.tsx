@@ -31,9 +31,9 @@ export function HeroSection() {
             id="hero-title"
             className="hero-in text-balance font-heading text-[2.6rem] font-extrabold leading-[1.04] tracking-tight text-white [animation-delay:80ms] sm:text-6xl lg:text-[4.25rem]"
           >
-            Ce soir, c&apos;est votre enfant qui{" "}
+            Ce soir, votre enfant choisit ses héros, Contéo{" "}
             <span className="relative whitespace-nowrap text-conteo-accent">
-              invente l&apos;histoire
+              raconte l&apos;histoire
               <svg
                 aria-hidden="true"
                 viewBox="0 0 300 14"
